@@ -1,6 +1,6 @@
 **Note:** The following merely contains the documentation of the API. A detailed description about the implementation can be found in the backend section
 
-**Note:** The following documentation consists of Markdown which has been generated from a swagger yaml file. Swagger is enabled by default in Asp.net web API applications. The conversion was performed using the following tool: https://github.com/syroegkin/swagger-markdown
+**Note:** The following documentation consists of Markdown which has been generated from a swagger yaml file. Swagger is enabled by default in Asp.net web API applications. The conversion was performed using the following tool: https://github.com/syroegkin/swagger-markdown. The output was further modified to include example values for body/response of endpoints.
 # ToDoAPI
 ## Version: 1.0
 
