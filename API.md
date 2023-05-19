@@ -186,5 +186,5 @@ Example Response:
 
 | Name | Type | Required |
 | ---- | ---- | ----------- |
-| content | string | No |
-| title | string | No |
+| content | string | Yes |
+| title | string | Yes |
