@@ -1,5 +1,6 @@
 # Overview
-frontend_WPF is a **desktop client**. As the name implies, it uses [WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/?view=netdesktop-7.0). WPF allows the developer to easily create Desktop applications with **C#**. The client is divided into four distinct parts. The first is the **MainWindox.xaml** file, which is used for markup. The second is **MainWindow.xaml.cs**, which is the main C# file, where the modifications to the markup take place. The third is **ToDoList.cs**, which provides all functionality that is needed to communicate with the [backend](https://github.com/OmengU/ToDoApplication/wiki/Backend). The last are **ToDo.cs** and **ToDoDto.cs**, which are used to store a todo and to pass data to endpoints respectively. They are the (nearly) same as in the backend and will thus not be explained further.
+frontend_WPF is a **desktop client**. As the name implies, it uses [WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/?view=netdesktop-7.0). WPF allows the developer to easily create Desktop applications with **C#**. The client is divided into four distinct parts. The first is the **MainWindox.xaml** file, which is used for markup. The second is **MainWindow.xaml.cs**, which is the main C# file, where the modifications to the markup take place. The third is **ToDoList.cs**, which provides all functionality that is needed to communicate with the [backend](https://github.com/OmengU/ToDoApplication/wiki/Backend). The last are **ToDo.cs** and **ToDoDto.cs**, which are used to store a ToDo and to pass data to endpoints respectively. They are the (nearly) same as in the backend and will thus not be explained further.
+![wpf client](https://github.com/OmengU/ToDoApplication/blob/main/documentation/images/wpf.png)
 
 ## MainWindow.xaml
 
@@ -104,7 +105,7 @@ private async void Button_Click(object sender, RoutedEventArgs e)
 
 # ToDoList.cs
 
-**ToDoList.cs** provides a class that stores ToDos locally. It also provides functions which communicate with the backend. For each CRUD-Operation there are two functions. One communictating with the backend directly:
+**ToDoList.cs** provides a class that stores ToDos locally. It also provides functions which communicate with the backend. For each CRUD-Operation there are two functions. One communicating with the backend directly:
 
 Example (POST):
 ```c#
@@ -133,4 +134,4 @@ public async Task add(string title, string content)
    ToDo toDo = await createToDo(new ToDoDto{ Title = title, Content = content});
 }
 ```
-As the structure is the same for the other **CRUD-Operations**, this documentation will only show the POST functions. One major difference to [frontend_lit](https://github.com/OmengU/ToDoApplication/wiki/frontend_lit) is that the user has to enter the **index** (first todo in table has index 0, second one 1, ...) of the ToDo they want to **delete/complete/alter**.
+As the structure is the same for the other **CRUD-Operations**, this documentation will only show the POST functions. One major difference to [frontend_lit](https://github.com/OmengU/ToDoApplication/wiki/frontend_lit) is that the user has to enter the **index** (first ToDo in table has index 0, second one 1, ...) of the ToDo they want to **delete/complete/alter**.
