@@ -7,7 +7,7 @@ This wiki includes the documentation of the ToDoApplication project. General inf
 
 ## Architecture(structure) of the project:
 <img src="https://raw.githubusercontent.com/OmengU/ToDoApplication/fcf9a9f5c0237f265bee6c11b535253f83b5274a/documentation/images/architecture.png" alt="architecture" height="750rem">
-A detailed description of the backend can be found here.
+A detailed description of the backend can be found [here](https://github.com/OmengU/ToDoApplication/wiki/Backend).
 
 ## Getting started:
 
@@ -48,7 +48,16 @@ Steps:
 3. Head to http://localhost:1234
 
 ## Explanation of Code
-- backend
-- API
-- frontend_lit
-- frontend_WPF
+- [backend](https://github.com/OmengU/ToDoApplication/wiki/Backend)
+- [API](https://github.com/OmengU/ToDoApplication/wiki/API)
+- [frontend_lit](https://github.com/OmengU/ToDoApplication/wiki/frontend_lit)
+- [frontend_WPF](https://github.com/OmengU/ToDoApplication/wiki/frontend_WPF)
+
+## Discussion of the Results
+This Project has brought me a great insight in the development of APIs and the Web.
+
+Asp.net is a great tool for developing backends and i can prefer it over Spring Boot, because it is easier to use and doesn't require unintuitive, often buggy bundlers like maven or cradle to function. The NuGet packages are also a lot easier to use than the Spring Boot dependencies. Lit is a great library for getting started with component based frontend development as it is easy and light weight. WPF on the other hand I would never touch again if I didn't have to, because writing markup/styling in Xaml is extremely annoying (Especially styling). Working with C# in the frontend is nice, so I would probably try something like [Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) instead.
+
+There were also some features which couldn't be implemented due to time restrictions:
+- user system
+- search functionality using **GetById** endpoint
