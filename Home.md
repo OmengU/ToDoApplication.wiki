@@ -7,6 +7,7 @@ This wiki includes the documentation of the ToDoApplication project. General inf
 
 ## Architecture(structure) of the project:
 <img src="https://raw.githubusercontent.com/OmengU/ToDoApplication/fcf9a9f5c0237f265bee6c11b535253f83b5274a/documentation/images/architecture.png" alt="architecture" height="750rem">
+
 A detailed description of the backend can be found [here](https://github.com/OmengU/ToDoApplication/wiki/Backend).
 
 ## Getting started:
