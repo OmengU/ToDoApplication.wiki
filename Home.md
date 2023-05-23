@@ -24,7 +24,7 @@ Steps:
 2. Start the database. This is done through docker as I have provided a docker-compose file
    1. Open Developer PowerShell or open folder in Powershell. Developer Powershell can be enabled at **View -> Terminal** 
    2. change into the ToDoApi directory (```cd TodoAPI```)
-   3. start the docker container with this command: ```docker compose up```. When first running the Project this command is to be used instead: ```$env:PASSWORD="password"; docker-compose up```.
+   3. start the docker container with this command: ```docker compose up```.
 3. Apply the database migration: Open Package Manager Console(**View --> Other Windows**) and execute this command: ```update-database```. This step can be skipped if the migration has already been applied.
 4. Start the program
 
