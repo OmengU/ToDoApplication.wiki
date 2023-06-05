@@ -41,7 +41,7 @@ The input fields used for the **CRUD-Operations** are located in a **StackPanel*
 </StackPanel>
 ```
 
-# Mainwindow.xaml.cs
+# MainWindow.xaml.cs
 
 The main purpose of **MainWindow.xaml.cs** is styling of the markup components and modifying the **ToDo Table**. For this purpose it contains several functions and an **ToDoList** instance:
 
