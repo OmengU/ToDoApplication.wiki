@@ -4,7 +4,7 @@ frontend_WPF is a **desktop client**. As the name implies, it uses [WPF](https:/
 
 ## MainWindow.xaml
 
-**Mainwindow.xaml** provides the markup for the interface. The Todos are saved in a **Table**, which is located in a **FlowDocumentScrollViewer**:
+**MainWindow.xaml** provides the markup for the interface. The Todos are saved in a **Table**, which is located in a **FlowDocumentScrollViewer**:
 ```xaml
 <FlowDocumentScrollViewer Grid.Column="0" Name="flowDocumentReader">
     <FlowDocument>
